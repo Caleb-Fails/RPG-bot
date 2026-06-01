@@ -1,0 +1,30 @@
+{
+  "518029079727833088:222940384316096512": {
+    "Strength": 15,
+    "Agility": 17,
+    "Endurance": 14,
+    "Intelligence": 14,
+    "Willpower": 10,
+    "HP": 28,
+    "MP": 20,
+    "Level": 6,
+    "EXP": 1020,
+    "StatPoints": 0,
+    "equipment": {
+      "weapon": "rusty_sword",
+      "offhand": null,
+      "head": null,
+      "chest": "cloth_shirt",
+      "legs": "cloth_pants",
+      "feet": "worn_boots",
+      "accessory": "slime_ring"
+    },
+    "inventory": [
+      "slime_ring",
+      "slime_ring",
+      "slime_ring",
+      "slime_ring",
+      "slime_ring"
+    ]
+  }
+}
